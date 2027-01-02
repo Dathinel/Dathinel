@@ -3,23 +3,23 @@
   <rect x="1" y="1" width="6" height="178" rx="3" fill="#E8833A"/>
   <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
     <text x="28" y="38" font-size="18" font-weight="600" fill="#E8833A">Lenguajes más usados</text>
-    <rect x="28.0" y="56" width="261.0" height="10" fill="#7355dd"/>
-    <rect x="289.0" y="56" width="45.9" height="10" fill="#dea584"/>
-    <rect x="334.9" y="56" width="24.2" height="10" fill="#3572A5"/>
-    <rect x="359.1" y="56" width="15.6" height="10" fill="#e34c26"/>
-    <rect x="374.7" y="56" width="10.2" height="10" fill="#f1e05a"/>
-    <rect x="384.9" y="56" width="7.1" height="10" fill="#012456"/>
+    <rect x="28.0" y="56" width="263.3" height="10" fill="#7355dd"/>
+    <rect x="291.3" y="56" width="46.2" height="10" fill="#dea584"/>
+    <rect x="337.5" y="56" width="24.3" height="10" fill="#3572A5"/>
+    <rect x="361.9" y="56" width="15.6" height="10" fill="#e34c26"/>
+    <rect x="377.5" y="56" width="9.3" height="10" fill="#f1e05a"/>
+    <rect x="386.8" y="56" width="5.2" height="10" fill="#012456"/>
     <circle cx="33" cy="91" r="5" fill="#7355dd"/>
-    <text x="44" y="96" font-size="14" fill="#ECECEC">C# <tspan fill="#B0B0B0">71.7 %</tspan></text>
+    <text x="44" y="96" font-size="14" fill="#ECECEC">C# <tspan fill="#B0B0B0">72.3 %</tspan></text>
     <circle cx="223" cy="91" r="5" fill="#dea584"/>
-    <text x="234" y="96" font-size="14" fill="#ECECEC">Rust <tspan fill="#B0B0B0">12.6 %</tspan></text>
+    <text x="234" y="96" font-size="14" fill="#ECECEC">Rust <tspan fill="#B0B0B0">12.7 %</tspan></text>
     <circle cx="33" cy="117" r="5" fill="#3572A5"/>
-    <text x="44" y="122" font-size="14" fill="#ECECEC">Python <tspan fill="#B0B0B0">6.6 %</tspan></text>
+    <text x="44" y="122" font-size="14" fill="#ECECEC">Python <tspan fill="#B0B0B0">6.7 %</tspan></text>
     <circle cx="223" cy="117" r="5" fill="#e34c26"/>
     <text x="234" y="122" font-size="14" fill="#ECECEC">HTML <tspan fill="#B0B0B0">4.3 %</tspan></text>
     <circle cx="33" cy="143" r="5" fill="#f1e05a"/>
-    <text x="44" y="148" font-size="14" fill="#ECECEC">JavaScript <tspan fill="#B0B0B0">2.8 %</tspan></text>
+    <text x="44" y="148" font-size="14" fill="#ECECEC">JavaScript <tspan fill="#B0B0B0">2.6 %</tspan></text>
     <circle cx="223" cy="143" r="5" fill="#012456"/>
-    <text x="234" y="148" font-size="14" fill="#ECECEC">PowerShell <tspan fill="#B0B0B0">2.0 %</tspan></text>
+    <text x="234" y="148" font-size="14" fill="#ECECEC">PowerShell <tspan fill="#B0B0B0">1.4 %</tspan></text>
   </g>
 </svg>
